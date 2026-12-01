@@ -228,6 +228,7 @@ h1 {
   text-wrap: balance;
 }
 .lede em { font-style: normal; font-weight: 600; }
+@media (max-width: 640px) { .lede .br-wide { display: none; } }
 
 .role {
   margin-top: 14px;
