@@ -211,8 +211,8 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 h1 {
   font-family: var(--serif);
-  font-weight: 500;
-  font-size: clamp(2.2rem, 4.8vw, 3.1rem);
+  font-weight: normal;
+  font-size: 34px;
   line-height: 1.1;
   letter-spacing: normal;
 }
